@@ -26,6 +26,8 @@
 3. Enter your name and monthly investment budget
 4. Start adding your investments, EMIs, and assets
 
+If you want to try the live demo, click on Open MoneyMind at the bottom of this page.
+
 That's it. Everything is saved locally in your browser's `localStorage`.
 
 ---
